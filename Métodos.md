@@ -13,7 +13,7 @@ Toda requisição à API retornará um objeto JSON com o seguinte formato:
 
 ## Requisitar informações sobre local
 ### Método
-> `POST /query/`
+> `POST /places/query/`
 ### Argumentos
 > * `code` - String - Código IBGE
 ### Respostas
