@@ -15,7 +15,7 @@ Toda requisição à API retornará um objeto JSON com o seguinte formato:
 ### Método
 > `POST /places/query/`
 ### Argumentos
-> * `code` - String - Código IBGE
+> * `code` - String - Código IBGE (null para referenciar todo o território nacional)
 ### Respostas
 > * `404 Not Found` Quando não houver nenhuma localidade com este código.
 > * `405 Method Not Allowed` Quando a requisição não for com o método `POST`
@@ -30,6 +30,7 @@ Toda requisição à API retornará um objeto JSON com o seguinte formato:
         "name": "Nome do local",
         "type": "Município, Estado, Distrito, ...",
         "state": "Retornará null se o tipo não for município.",
+        "geojson": "Retornará um link com o geojson desta região."
         "data": {...} // Essa seção conterá os dados. Nem todas as regiões ofertam a mesma riqueza de informações,
     }                 // portanto os parâmetros nem sempre serão os mesmos.
 }
