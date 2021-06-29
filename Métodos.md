@@ -162,22 +162,5 @@ Toda requisição à API retornará um objeto JSON com o seguinte formato:
     "status": 200
     "message": "OK",
     "error": false,
-    "token": "***" // O token será assinado com a chave privada do servidor.
+    "token": "***"
 }
-```
-## Requisitar a chave pública do servidor
-### Método
-> `GET /auth/public_key`
-### Argumentos
-> * Não há argumentos
-### Respostas
-> * `405 Method Not Allowed` Quando a requisição não for com o método `GET`
-> * `200 OK`
-```js
-{
-    "status": 200,
-    "message": "OK",
-    "error": false,
-    "public_key": "***"
-}
-```
